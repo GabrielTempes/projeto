@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Como Doar - ONG Cruzeiro do Sul</title>
+    <link rel="stylesheet" href="styles.css" />
+</head>
+
+<body>
+
+    <header class="site-header">
+        <div class="nav container">
+            <a class="logo" href="index.html">ONG Cruzeiro do Sul</a>
+            <ul class="menu">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="sobre.html">Sobre</a></li>
+                <li><a href="projetos.html">Projetos</a></li>
+                <li><a href="voluntariado.html">Voluntariado</a></li>
+                <li><a href="doacoes.html">Como Doar</a></li>
+                <li><a href="transparencia.html">Transparência</a></li>
+                <li><a href="contato.html">Contato</a></li>
+                <li><a href="blog.html">Blog</a></li>
+            </ul>
+        </div>
+    </header>
+
+
+    <div class="container">
+        <h2>Como doar</h2>
+        <p>Opções de doação: cartão, boleto e transferência (simulação).</p>
+        <form id="form-doacao-2" novalidate>
+            <div class="form-grid">
+                <input type="text" name="nome" placeholder="Nome completo" required>
+                <input type="email" name="email" placeholder="Email" required>
+                <input type="number" name="valor" placeholder="Valor (R$)" min="1" required>
+                <input type="text" name="cep" placeholder="CEP" data-mask="cep" required>
+            </div>
+            <button class="btn" type="submit">Doar</button>
+
+            <script>
+                document.getElementById('form-doacao-2').addEventListener('submit', function(event) {
+                    event.preventDefault();
+                    alert('Obrigado pela sua doação!');
+                });
+            </script>
+        </form>
+    </div>
+
+
+    <footer class="container">
+        <p>© ONG Cruzeiro do Sul — Transparência e compromisso</p>
+    </footer>
+    <script src="app.js"></script>
+
+</body>
+
+</html>

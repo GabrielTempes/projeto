@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Voluntariado - ONG Cruzeiro do Sul</title>
+    <link rel="stylesheet" href="styles.css" />
+</head>
+
+<body>
+
+    <header class="site-header">
+        <div class="nav container">
+            <a class="logo" href="index.html">ONG Cruzeiro do Sul</a>
+            <ul class="menu">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="sobre.html">Sobre</a></li>
+                <li><a href="projetos.html">Projetos</a></li>
+                <li><a href="voluntariado.html">Voluntariado</a></li>
+                <li><a href="doacoes.html">Como Doar</a></li>
+                <li><a href="transparencia.html">Transparência</a></li>
+                <li><a href="contato.html">Contato</a></li>
+                <li><a href="blog.html">Blog</a></li>
+            </ul>
+        </div>
+    </header>
+
+
+    <div class="container">
+        <h2>Voluntariado</h2>
+        <form id="form-voluntario" class="form-grid" novalidate>
+            <input type="text" name="nome" placeholder="Nome completo" required>
+            <input type="text" name="cpf" placeholder="CPF" data-mask="cpf" required>
+            <input type="email" name="email" placeholder="Email" required>
+            <input type="text" name="telefone" placeholder="Telefone" data-mask="phone" required>
+            <label>Habilidades</label>
+            <select name="habilidades" required>
+      <option value="">Selecione</option>
+      <option>Ensino</option><option>Saúde</option><option>Logística</option>
+    </select>
+            <label>Disponibilidade</label>
+            <select name="disponibilidade" required>
+      <option value="">Selecione</option><option>Manhã</option><option>Tarde</option><option>Noite</option>
+    </select>
+            <button class="btn" type="submit">Cadastrar</button>
+
+            <script>
+                document.getElementById('form-voluntario').addEventListener('submit', function(event) {
+                    event.preventDefault();
+                    alert('Obrigado por se voluntariar!');
+                });
+            </script>
+        </form>
+    </div>
+
+    <footer class="container">
+        <p>©ONG Cruzeiro do Sul— Transparência e compromisso</p>
+    </footer>
+    <script src="app.js"></script>
+
+</body>
+
+</html>

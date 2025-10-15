@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Transparência - ONG Cruzeiro do Sul</title>
+    <link rel="stylesheet" href="styles.css" />
+</head>
+
+<body>
+
+    <header class="site-header">
+        <div class="nav container">
+            <a class="logo" href="index.html">ONG Cruzeiro do Sul</a>
+            <ul class="menu">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="sobre.html">Sobre</a></li>
+                <li><a href="projetos.html">Projetos</a></li>
+                <li><a href="voluntariado.html">Voluntariado</a></li>
+                <li><a href="doacoes.html">Como Doar</a></li>
+                <li><a href="transparencia.html">Transparência</a></li>
+                <li><a href="contato.html">Contato</a></li>
+                <li><a href="blog.html">Blog</a></li>
+            </ul>
+        </div>
+    </header>
+
+
+    <div class="container">
+        <h2>Transparência</h2>
+        <p>Relatórios financeiros, demonstrativos e prestação de contas.</p>
+        <div class="canvas-wrap">
+            <h3>Distribuição de recursos</h3>
+            <canvas id="chart-pie" width="200" height="150"></canvas>
+        </div>
+        <div class="canvas-wrap" style="margin-top:1rem">
+            <h3>Evolução de voluntários</h3>
+            <canvas id="chart-line" width="350" height="100"></canvas>
+        </div>
+        <div class="canvas-wrap" style="margin-top:1rem">
+            <h3>Impacto por região</h3>
+            <canvas id="chart-bar" width="250" height="120"></canvas>
+        </div>
+    </div>
+
+
+    <footer class="container">
+        <p>© ONG Cruzeiro do Sul — Transparência e compromisso</p>
+    </footer>
+    <script src="app.js"></script>
+
+</body>
+
+</html>

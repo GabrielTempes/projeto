@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Contato - ONG Cruzeiro do Sul</title>
+    <link rel="stylesheet" href="styles.css" />
+</head>
+
+<body>
+
+    <header class="site-header">
+        <div class="nav container">
+            <a class="logo" href="index.html">ONG Cruzeiro do Sul</a>
+            <ul class="menu">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="sobre.html">Sobre</a></li>
+                <li><a href="projetos.html">Projetos</a></li>
+                <li><a href="voluntariado.html">Voluntariado</a></li>
+                <li><a href="doacoes.html">Como Doar</a></li>
+                <li><a href="transparencia.html">Transparência</a></li>
+                <li><a href="contato.html">Contato</a></li>
+                <li><a href="blog.html">Blog</a></li>
+            </ul>
+        </div>
+    </header>
+
+
+    <div class="container">
+        <h2>Contato</h2>
+        <form id="form-contato" enctype="multipart/form-data" novalidate>
+            <input type="text" name="nome" placeholder="Nome" required>
+            <input type="email" name="email" placeholder="Email" required>
+            <select name="assunto" required>
+      <option value=''>Assunto</option><option>Parcerias</option><option>Donativos</option><option>Outros</option>
+    </select>
+            <textarea name="mensagem" placeholder="Mensagem" required></textarea>
+            <label>Anexar arquivo (opcional)</label>
+            <input type="file" name="anexo" accept=".pdf,.jpg,.png">
+            <button class="btn" type="submit">Enviar</button>
+            <script>
+                document.getElementById('form-contato').addEventListener('submit', function(event) {
+                    event.preventDefault();
+                    alert('Mensagem enviada com sucesso!');
+                });
+            </script>
+        </form>
+    </div>
+
+
+    <footer class="container">
+        <p>©ONG Cruzeiro do Sul— Transparência e compromisso</p>
+        < /p>
+            < /footer>
+                < script src="app.js">
+                    </script>
+
+</body>
+
+</html>
